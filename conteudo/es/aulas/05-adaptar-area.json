@@ -71,7 +71,7 @@
           "sub": "comercial y representantes",
           "texto": [
             "Tareas: preparar una propuesta, resumir una visita, responder una cotización, priorizar la cartera. Riesgo típico: descuento o plazo fuera de la política (falla F5 del laboratorio).",
-            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">8020 — Ventas, gestión y estrategia comercial</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">GPT-6 Astra en la práctica</a> (delegar la propuesta completa con prueba)."
+            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">8020 — Ventas, gestión y estrategia comercial</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">GPT-6 Astra en la práctica</a> (delegar la propuesta completa con prueba)."
           ],
           "exemplo": {
             "rot": "Ejercicio",
@@ -83,7 +83,7 @@
           "sub": "SAC y WhatsApp",
           "texto": [
             "Tareas: responder un reclamo, avisar de un retraso, registrar un cambio. Riesgo típico: una orden escondida en el mensaje del cliente y datos personales (fallas F6 y F8).",
-            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Agente bajo control</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/guia/\">criaagentes: un asistente de WhatsApp que nunca inventa</a>."
+            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Agente bajo control</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/guia/\">criaagentes: un asistente de WhatsApp que nunca inventa</a>."
           ],
           "exemplo": {
             "rot": "Ejercicio",
@@ -95,7 +95,7 @@
           "sub": "gestión de personas",
           "texto": [
             "Tareas: descripción de puesto, guion de entrevista, preparar una conversación difícil, plan de desarrollo. Riesgo típico: datos personales de empleados y decisiones sobre personas entregadas a la IA.",
-            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Segunda Opinión</a> (conversaciones difíciles y desarrollo de personas) · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Empresas de 2027</a> (personas, procesos y agentes)."
+            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Segunda Opinión</a> (conversaciones difíciles y desarrollo de personas) · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Empresas de 2027</a> (personas, procesos y agentes)."
           ],
           "exemplo": {
             "rot": "Regla",
@@ -107,7 +107,7 @@
           "sub": "despacho y jurídico interno",
           "texto": [
             "Tareas: primera lectura de contrato, plazos, resumen de proceso. Riesgo típico: secreto profesional y secreto de justicia en la herramienta equivocada.",
-            "Curso: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Agentes en el despacho de abogados</a> (el agente lee, cuenta y prepara; el abogado decide y firma)."
+            "Curso: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Agentes en el despacho de abogados</a> (el agente lee, cuenta y prepara; el abogado decide y firma)."
           ],
           "exemplo": {
             "rot": "Ejercicio",
@@ -119,7 +119,7 @@
           "sub": "cuentas y contabilidad",
           "texto": [
             "Tareas: conciliar extracto, cobrar a un moroso, explicar la variación del mes. Riesgo típico: quien registra también aprueba, y datos de clientes enviados fuera sin contrato (falla F10).",
-            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Agentes en contabilidad y finanzas</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/curso/\">LOOP-R</a> (mejora con número antes y después)."
+            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Agentes en contabilidad y finanzas</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/curso/\">LOOP-R</a> (mejora con número antes y después)."
           ],
           "exemplo": {
             "rot": "Regla",
@@ -131,7 +131,7 @@
           "sub": "procesos, logística, gestores",
           "texto": [
             "Tareas: mapear un proceso, armar una rutina de pedidos, medir antes y después, decidir con claridad. Riesgo típico: automatizar sin línea de base y no saber si ayudó (falla F11).",
-            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Arquitecto de Trabajo con IA</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Copilot + Agentes para Empresas</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Gestión de Agentes: los 7 principios</a>."
+            "Cursos: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Arquitecto de Trabajo con IA</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Copilot + Agentes para Empresas</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Gestión de Agentes: los 7 principios</a>."
           ],
           "exemplo": {
             "rot": "Para todos",
@@ -148,7 +148,7 @@
         {
           "rot": "Ruta por área (entregar al grupo)",
           "icone": "lista",
-          "conteudo": "RUTA DE IA · <área> · <empresa>\n\nTAREAS QUE VAMOS A MEJORAR\n1. <tarea de la semana>\n2. <tarea de la semana>\n3. <tarea de la semana>\n\nPALABRAS DEL ÁREA (usar en los ejercicios)\n<pedido, ruta, factura, cambio...>\n\nRIESGO TÍPICO DEL ÁREA\n- El error caro: <...>\n- Quién aprueba: <nombre/cargo>\n\nDESPUÉS DEL TALLER (cursos abiertos y gratuitos de ARCKHÉ)\nSemana 1: <curso 1> · <enlace>\nSemana 2: <curso 2> · <enlace>\nSemana 3: <curso 3> · <enlace>\nBase para todos: Del chat al agente · https://linnoff88-dev.github.io/arckhe-/es/\n\nSEGUIMIENTO\n- Referente del área: <nombre> · encuentro de 15 min el <día/hora>"
+          "conteudo": "RUTA DE IA · <área> · <empresa>\n\nTAREAS QUE VAMOS A MEJORAR\n1. <tarea de la semana>\n2. <tarea de la semana>\n3. <tarea de la semana>\n\nPALABRAS DEL ÁREA (usar en los ejercicios)\n<pedido, ruta, factura, cambio...>\n\nRIESGO TÍPICO DEL ÁREA\n- El error caro: <...>\n- Quién aprueba: <nombre/cargo>\n\nDESPUÉS DEL TALLER (cursos abiertos y gratuitos de ARCKHÉ)\nSemana 1: <curso 1> · <enlace>\nSemana 2: <curso 2> · <enlace>\nSemana 3: <curso 3> · <enlace>\nBase para todos: Del chat al agente · https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/es/\n\nSEGUIMIENTO\n- Referente del área: <nombre> · encuentro de 15 min el <día/hora>"
         },
         {
           "rot": "Prompt · adaptar un ejercicio a otra área",
@@ -251,37 +251,37 @@
         },
         {
           "t": "Del chat al agente: base para cualquier área",
-          "href": "https://linnoff88-dev.github.io/arckhe-/es/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/es/",
           "icone": "seta"
         },
         {
           "t": "Agentes en la clínica: cuaderno del área de salud",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/",
           "icone": "pasta"
         },
         {
           "t": "Agentes: el Nuevo Office, formación por perfil",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/",
           "icone": "usuario"
         },
         {
           "t": "Laboratorio Horizonte: Agente de WhatsApp (F5–F7)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/pecas/agente-whatsapp/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/pecas/agente-whatsapp/",
           "icone": "lupa"
         },
         {
           "t": "Laboratorio Horizonte: Planilla de clientes (F8)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/pecas/planilha-clientes/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/pecas/planilha-clientes/",
           "icone": "lupa"
         },
         {
           "t": "Laboratorio Horizonte: Resumen de atención (F10)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/pecas/resumo-atendimento/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/pecas/resumo-atendimento/",
           "icone": "lupa"
         },
         {
           "t": "Laboratorio Horizonte: Panel de indicadores (F11)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/pecas/painel/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/pecas/painel/",
           "icone": "lupa"
         }
       ]

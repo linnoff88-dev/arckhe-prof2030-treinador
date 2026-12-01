@@ -1,22 +1,22 @@
 {
   "id": "prof2030-treinador",
   "lang": "es",
-  "url": "https://linnoff88-dev.github.io/arckhe-/es/",
+  "url": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/es/",
   "nome": "Formador de IA",
   "sub": "Profesional 2030 · formación",
   "icone": "megafone",
   "volta": {
     "t": "Profesional 2030",
-    "href": "https://linnoff88-dev.github.io/arckhe-/"
+    "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/"
   },
   "lado_card": {
     "rot": "Proyecto final",
     "t": "Kit de taller de 1 hora",
     "texto": "Para el equipo de atención de Horizonte Distribuidora: guion, ejercicios, rúbrica y seguimiento.",
     "link": "Abrir la empresa laboratorio",
-    "href": "https://linnoff88-dev.github.io/arckhe-/"
+    "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/"
   },
-  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · parte de <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Profesional 2030</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · La certificación ARCKHÉ es de calificación, no de una profesión regulada. · <a href=\"https://www.ARCKHÉ AI/cursos/340-profissional-2030-treinador-de-ia-workshops-e-formacao-de-equipes-8-aulas/\">Ficha de este curso en ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guía: cómo aprender IA</a>",
+  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ Learning v7.2 · parte de <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Profesional 2030</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · La certificación ARCKHÉ es de calificación, no de una profesión regulada. · <a href=\"https://www.ARCKHÉ AI/cursos/340-profissional-2030-treinador-de-ia-workshops-e-formacao-de-equipes-8-aulas/\">Ficha de este curso en ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guía: cómo aprender IA</a>",
   "videos": {},
   "inicio": {
     "kicker": "Profesional 2030 · formación Formador de IA · 8 clases",
@@ -25,7 +25,7 @@
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Ver Profesional 2030",
-      "href": "https://linnoff88-dev.github.io/arckhe-/"
+      "href": "https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/"
     },
     "capa_alt": "Sala de capacitación pequeña con rotafolio, sillas en semicírculo y un facilitador señalando la pizarra.",
     "numeros": [
@@ -69,10 +69,10 @@
       {
         "t": "Parte de Profesional 2030",
         "itens": [
-          "Este curso forma parte de <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Profesional 2030</a>. Cada formación tendrá certificación ARCKHÉ; detalles pronto.",
-          "Requisito previo recomendado (no obligatorio): <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Base común</a>.",
-          "Otras formaciones: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Consultor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Auditor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Mentor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Formador</a>.",
-          "Empresa usada en los ejercicios: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Laboratorio Horizonte Distribuidora</a>."
+          "Este curso forma parte de <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Profesional 2030</a>. Cada formación tendrá certificación ARCKHÉ; detalles pronto.",
+          "Requisito previo recomendado (no obligatorio): <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Base común</a>.",
+          "Otras formaciones: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Consultor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Auditor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Mentor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Formador</a>.",
+          "Empresa usada en los ejercicios: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-treinador/arckhe-/\">Laboratorio Horizonte Distribuidora</a>."
         ]
       }
     ]

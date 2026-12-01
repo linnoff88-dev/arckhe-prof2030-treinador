@@ -1,20 +1,9 @@
-﻿# prof2030-treinador
+[![arckhe-prof2030-treinador — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prof2030-treinador/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# prof2030-treinador
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha no ARCKHÉ AI](https://www.ARCKHÉ AI/cursos/340-profissional-2030-treinador-de-ia-workshops-e-formacao-de-equipes-8-aulas/)
-- [Guia: como aprender inteligência artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-prof2030-treinador/cursos/340-profissional-2030-treinador-de-ia-workshops-e-formacao-de-equipes-8-aulas/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-prof2030-treinador/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-prof2030-treinador/cursos/)
